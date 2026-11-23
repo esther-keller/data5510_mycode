@@ -46,8 +46,6 @@ print('Number of NODES in graph G with degree greater than 5:', count_degree_nod
 
 
 
-
-
 ''' --------Notes--------
 NetworkX = Python library for creating, manipulating, etc. graphs
 Node (vertex) = the things being represented
