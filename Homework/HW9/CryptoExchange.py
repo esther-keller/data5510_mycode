@@ -81,6 +81,8 @@ def find_arbitrage(g):
                     print(reverse_path, reverse_weight)
                     print(factor)
 
+                    printed_any = True
+
                     if factor < smallest_factor:
                         smallest_factor = factor
                         smallest_paths = (forward_path,reverse_path)
@@ -93,6 +95,7 @@ def find_arbitrage(g):
             if not printed_any:
                 print("No More Valid Paths Found")
             print("----------------------------------- ")
+            print("-- END OF PATHS --")
             print()
 
     print()
