@@ -1,21 +1,26 @@
 import os
 from pathlib import Path
 from dotenv import load_dotenv
+from alpaca.trading.client import TradingClient
 
-# Find the .env file
+# Load credentials
 env_path = Path(__file__).resolve().parent / ".env"
+load_dotenv(dotenv_path=env_path)
 
-# Check whether the file exists
-print("ENV file exists:", env_path.is_file())
-
-# Load the file
-loaded = load_dotenv(dotenv_path=env_path)
-
-print("ENV file loaded:", loaded)
-
-# Check the credentials without displaying them
 api_key = os.getenv("ALPACA_API_KEY")
 secret_key = os.getenv("ALPACA_SECRET_KEY")
 
-print("API Key Found:", bool(api_key))
-print("Secret Key Found:", bool(secret_key))
+# Connect to paper trading
+client = TradingClient(
+    api_key,
+    secret_key,
+    paper=True
+)
+
+# Retrieve account information
+account = client.get_account()
+
+print("Connected to Alpaca Paper Trading!")
+print("Account Status:", account.status)
+print("Available Cash:", account.cash)
+print("Buying Power:", account.buying_power)
