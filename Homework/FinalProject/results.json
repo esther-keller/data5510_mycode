@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-15T22:12:25.882873+00:00",
+    "timestamp": "2026-12-15T22:26:21.916789+00:00",
     "total_cryptocurrencies": 13,
     "total_exchange_rates": 130,
-    "profitable_cycles_found": 99,
+    "profitable_cycles_found": 128,
     "cycle_assumption": "Only 3-coin cycles (A -> B -> C -> A) are checked.",
     "coins_without_incoming_coingecko_rates": [
         "ada",
@@ -11,504 +11,734 @@
     ],
     "best_opportunity": {
         "path": [
-            "btc",
+            "bch",
             "sol",
             "eos",
-            "btc"
+            "bch"
         ],
-        "factor": "1.0043066676",
-        "profit_percent": "0.4306667600"
+        "factor": "1.00047219690836",
+        "profit_percent": "0.04721969083600"
     },
     "all_opportunities": [
         {
             "path": [
-                "btc",
-                "sol",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.0043066676",
-            "profit_percent": "0.4306667600"
-        },
-        {
-            "path": [
-                "btc",
-                "ltc",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00406196096",
-            "profit_percent": "0.40619609600"
-        },
-        {
-            "path": [
-                "btc",
-                "link",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00387335888",
-            "profit_percent": "0.38733588800"
-        },
-        {
-            "path": [
-                "btc",
-                "xrp",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00385014525000",
-            "profit_percent": "0.38501452500000"
-        },
-        {
-            "path": [
-                "eth",
-                "eos",
-                "btc",
-                "eth"
-            ],
-            "factor": "1.00384707533784",
-            "profit_percent": "0.38470753378400"
-        },
-        {
-            "path": [
-                "btc",
-                "xlm",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00384401900232",
-            "profit_percent": "0.38440190023200"
-        },
-        {
-            "path": [
-                "btc",
-                "dot",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00384158681872",
-            "profit_percent": "0.38415868187200"
-        },
-        {
-            "path": [
-                "btc",
-                "bch",
-                "eos",
-                "btc"
-            ],
-            "factor": "1.00370374600",
-            "profit_percent": "0.37037460000"
-        },
-        {
-            "path": [
-                "btc",
-                "ltc",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.00075188416",
-            "profit_percent": "0.07518841600"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "btc",
-                "eth"
-            ],
-            "factor": "1.00056226415686",
-            "profit_percent": "0.05622641568600"
-        },
-        {
-            "path": [
-                "btc",
-                "link",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.00056203896",
-            "profit_percent": "0.05620389600"
-        },
-        {
-            "path": [
-                "btc",
-                "xrp",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.00053972926700",
-            "profit_percent": "0.05397292670000"
-        },
-        {
-            "path": [
-                "btc",
-                "sol",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.0005355737636",
-            "profit_percent": "0.0535573763600"
-        },
-        {
-            "path": [
-                "btc",
-                "eos",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.0005350107771616",
-            "profit_percent": "0.0535010777161600"
-        },
-        {
-            "path": [
-                "btc",
-                "dot",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.00053118558848",
-            "profit_percent": "0.05311855884800"
-        },
-        {
-            "path": [
-                "ltc",
-                "sol",
-                "eos",
-                "ltc"
-            ],
-            "factor": "1.0004603461452166",
-            "profit_percent": "0.0460346145216600"
-        },
-        {
-            "path": [
-                "xrp",
-                "sol",
-                "eos",
-                "xrp"
-            ],
-            "factor": "1.0004594628243192",
-            "profit_percent": "0.0459462824319200"
-        },
-        {
-            "path": [
-                "eos",
-                "link",
-                "sol",
-                "eos"
-            ],
-            "factor": "1.0004593967292115",
-            "profit_percent": "0.0459396729211500"
-        },
-        {
-            "path": [
-                "eos",
-                "xlm",
-                "sol",
-                "eos"
-            ],
-            "factor": "1.0004592989915702",
-            "profit_percent": "0.0459298991570200"
-        },
-        {
-            "path": [
-                "eos",
-                "dot",
-                "sol",
-                "eos"
-            ],
-            "factor": "1.0004590286687568",
-            "profit_percent": "0.0459028668756800"
-        },
-        {
-            "path": [
                 "bch",
                 "sol",
                 "eos",
                 "bch"
             ],
-            "factor": "1.0004473008942",
-            "profit_percent": "0.0447300894200"
-        },
-        {
-            "path": [
-                "eth",
-                "sol",
-                "eos",
-                "eth"
-            ],
-            "factor": "1.00035132388917",
-            "profit_percent": "0.03513238891700"
-        },
-        {
-            "path": [
-                "btc",
-                "bch",
-                "xlm",
-                "btc"
-            ],
-            "factor": "1.00021776310",
-            "profit_percent": "0.02177631000"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "link",
-                "eth"
-            ],
-            "factor": "1.0001933648713710",
-            "profit_percent": "0.0193364871371000"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "ltc",
-                "eth"
-            ],
-            "factor": "1.0001926742769752",
-            "profit_percent": "0.0192674276975200"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "sol",
-                "eth"
-            ],
-            "factor": "1.0001924487569010",
-            "profit_percent": "0.0192448756901000"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "bch",
-                "eth"
-            ],
-            "factor": "1.0001920508724956",
-            "profit_percent": "0.0192050872495600"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "dot",
-                "eth"
-            ],
-            "factor": "1.00018336374385",
-            "profit_percent": "0.01833637438500"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "xlm",
-                "eth"
-            ],
-            "factor": "1.00017158030127",
-            "profit_percent": "0.01715803012700"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "eos",
-                "eth"
-            ],
-            "factor": "1.00008437417625",
-            "profit_percent": "0.00843741762500"
-        },
-        {
-            "path": [
-                "btc",
-                "ltc",
-                "xrp",
-                "btc"
-            ],
-            "factor": "1.00004215680",
-            "profit_percent": "0.00421568000"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "xrp",
-                "eth"
-            ],
-            "factor": "1.0000297616795190",
-            "profit_percent": "0.0029761679519000"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "ltc",
-                "eth"
-            ],
-            "factor": "1.0000288441557988",
-            "profit_percent": "0.0028844155798800"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "link",
-                "eth"
-            ],
-            "factor": "1.0000284494589840",
-            "profit_percent": "0.0028449458984000"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "sol",
-                "eth"
-            ],
-            "factor": "1.0000276290948435",
-            "profit_percent": "0.0027629094843500"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "bch",
-                "eth"
-            ],
-            "factor": "1.0000275483145024",
-            "profit_percent": "0.0027548314502400"
-        },
-        {
-            "path": [
-                "eth",
-                "xrp",
-                "btc",
-                "eth"
-            ],
-            "factor": "1.00001974425165",
-            "profit_percent": "0.00197442516500"
-        },
-        {
-            "path": [
-                "eth",
-                "xlm",
-                "dot",
-                "eth"
-            ],
-            "factor": "1.0000189983756192",
-            "profit_percent": "0.0018998375619200"
-        },
-        {
-            "path": [
-                "xrp",
-                "eos",
-                "sol",
-                "xrp"
-            ],
-            "factor": "1.00000991088459625",
-            "profit_percent": "0.00099108845962500"
-        },
-        {
-            "path": [
-                "eos",
-                "sol",
-                "dot",
-                "eos"
-            ],
-            "factor": "1.000007852239926",
-            "profit_percent": "0.000785223992600"
-        },
-        {
-            "path": [
-                "eth",
-                "sol",
-                "xrp",
-                "eth"
-            ],
-            "factor": "1.00000763101433955",
-            "profit_percent": "0.00076310143395500"
-        },
-        {
-            "path": [
-                "eth",
-                "eos",
-                "sol",
-                "eth"
-            ],
-            "factor": "1.0000064283438330",
-            "profit_percent": "0.0006428343833000"
+            "factor": "1.00047219690836",
+            "profit_percent": "0.04721969083600"
         },
         {
             "path": [
                 "ltc",
                 "sol",
-                "xrp",
+                "eos",
                 "ltc"
             ],
-            "factor": "1.0000058726484104068",
-            "profit_percent": "0.0005872648410406800"
+            "factor": "1.0004660623480688",
+            "profit_percent": "0.0466062348068800"
         },
         {
             "path": [
                 "xrp",
-                "link",
                 "sol",
+                "eos",
                 "xrp"
             ],
-            "factor": "1.0000057018560519090",
-            "profit_percent": "0.0005701856051909000"
-        },
-        {
-            "path": [
-                "xrp",
-                "xlm",
-                "sol",
-                "xrp"
-            ],
-            "factor": "1.00000553061816381",
-            "profit_percent": "0.00055306181638100"
-        },
-        {
-            "path": [
-                "xrp",
-                "bch",
-                "sol",
-                "xrp"
-            ],
-            "factor": "1.0000051752303753",
-            "profit_percent": "0.0005175230375300"
+            "factor": "1.0004642147835786",
+            "profit_percent": "0.0464214783578600"
         },
         {
             "path": [
                 "eos",
+                "link",
                 "sol",
-                "xlm",
                 "eos"
             ],
-            "factor": "1.00000494435968252",
-            "profit_percent": "0.00049443596825200"
+            "factor": "1.0004642101197216",
+            "profit_percent": "0.0464210119721600"
+        },
+        {
+            "path": [
+                "eos",
+                "dot",
+                "sol",
+                "eos"
+            ],
+            "factor": "1.0004640164703184",
+            "profit_percent": "0.0464016470318400"
+        },
+        {
+            "path": [
+                "eos",
+                "xlm",
+                "sol",
+                "eos"
+            ],
+            "factor": "1.0004627139713613",
+            "profit_percent": "0.0462713971361300"
+        },
+        {
+            "path": [
+                "eth",
+                "sol",
+                "eos",
+                "eth"
+            ],
+            "factor": "1.00041961943770",
+            "profit_percent": "0.04196194377000"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0003528726239014",
+            "profit_percent": "0.0352872623901400"
+        },
+        {
+            "path": [
+                "btc",
+                "xrp",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0003466053068904",
+            "profit_percent": "0.0346605306890400"
+        },
+        {
+            "path": [
+                "btc",
+                "dot",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0003463788082058",
+            "profit_percent": "0.0346378808205800"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "btc",
+                "eth"
+            ],
+            "factor": "1.00034461269532950732",
+            "profit_percent": "0.03446126953295073200"
+        },
+        {
+            "path": [
+                "btc",
+                "sol",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0003442131018697664",
+            "profit_percent": "0.0344213101869766400"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0003440845389442",
+            "profit_percent": "0.0344084538944200"
+        },
+        {
+            "path": [
+                "btc",
+                "dot",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.000314417937302",
+            "profit_percent": "0.031441793730200"
+        },
+        {
+            "path": [
+                "btc",
+                "xrp",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.0003140700831759",
+            "profit_percent": "0.0314070083175900"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.0003131240468704",
+            "profit_percent": "0.0313124046870400"
+        },
+        {
+            "path": [
+                "btc",
+                "bch",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.0003127641953498",
+            "profit_percent": "0.0312764195349800"
+        },
+        {
+            "path": [
+                "eth",
+                "ltc",
+                "btc",
+                "eth"
+            ],
+            "factor": "1.00031086437969597768",
+            "profit_percent": "0.03108643796959776800"
+        },
+        {
+            "path": [
+                "btc",
+                "sol",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.00031063115529000",
+            "profit_percent": "0.03106311552900000"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.0003105464967524",
+            "profit_percent": "0.0310546496752400"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.0003018468658895",
+            "profit_percent": "0.0301846865889500"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "xrp",
+                "eth"
+            ],
+            "factor": "1.0002958455657610",
+            "profit_percent": "0.0295845565761000"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "bch",
+                "eth"
+            ],
+            "factor": "1.0002929839756250310",
+            "profit_percent": "0.0292983975625031000"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "sol",
+                "eth"
+            ],
+            "factor": "1.0002905960483539120",
+            "profit_percent": "0.0290596048353912000"
+        },
+        {
+            "path": [
+                "btc",
+                "xrp",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0002861911389632",
+            "profit_percent": "0.0286191138963200"
+        },
+        {
+            "path": [
+                "btc",
+                "dot",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0002860812309248",
+            "profit_percent": "0.0286081230924800"
+        },
+        {
+            "path": [
+                "btc",
+                "bch",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.00028468834028032",
+            "profit_percent": "0.02846883402803200"
+        },
+        {
+            "path": [
+                "btc",
+                "link",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0002831280704504",
+            "profit_percent": "0.0283128070450400"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0002827350967232",
+            "profit_percent": "0.0282735096723200"
+        },
+        {
+            "path": [
+                "eth",
+                "sol",
+                "btc",
+                "eth"
+            ],
+            "factor": "1.00028266267890989952",
+            "profit_percent": "0.02826626789098995200"
+        },
+        {
+            "path": [
+                "btc",
+                "dot",
+                "link",
+                "btc"
+            ],
+            "factor": "1.000281570387246",
+            "profit_percent": "0.028157038724600"
+        },
+        {
+            "path": [
+                "btc",
+                "xrp",
+                "link",
+                "btc"
+            ],
+            "factor": "1.000281504979233",
+            "profit_percent": "0.028150497923300"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0002807237513728",
+            "profit_percent": "0.0280723751372800"
+        },
+        {
+            "path": [
+                "btc",
+                "bch",
+                "link",
+                "btc"
+            ],
+            "factor": "1.0002802626922176",
+            "profit_percent": "0.0280262692217600"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "link",
+                "btc"
+            ],
+            "factor": "1.000279727328978",
+            "profit_percent": "0.027972732897800"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "link",
+                "btc"
+            ],
+            "factor": "1.000278737734032",
+            "profit_percent": "0.027873773403200"
+        },
+        {
+            "path": [
+                "eth",
+                "link",
+                "btc",
+                "eth"
+            ],
+            "factor": "1.0002779876358918",
+            "profit_percent": "0.0277987635891800"
+        },
+        {
+            "path": [
+                "btc",
+                "sol",
+                "link",
+                "btc"
+            ],
+            "factor": "1.0002778776036360",
+            "profit_percent": "0.0277877603636000"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "xlm",
+                "eth"
+            ],
+            "factor": "1.0002632805851195",
+            "profit_percent": "0.0263280585119500"
+        },
+        {
+            "path": [
+                "btc",
+                "ltc",
+                "bch",
+                "btc"
+            ],
+            "factor": "1.0002560568772612",
+            "profit_percent": "0.0256056877261200"
+        },
+        {
+            "path": [
+                "btc",
+                "link",
+                "ltc",
+                "btc"
+            ],
+            "factor": "1.0002493614020336",
+            "profit_percent": "0.0249361402033600"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "eos",
+                "eth"
+            ],
+            "factor": "1.0002468779820050",
+            "profit_percent": "0.0246877982005000"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "link",
+                "eth"
+            ],
+            "factor": "1.0002305283835040",
+            "profit_percent": "0.0230528383504000"
+        },
+        {
+            "path": [
+                "btc",
+                "link",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0002211154479104",
+            "profit_percent": "0.0221115447910400"
+        },
+        {
+            "path": [
+                "eth",
+                "btc",
+                "ltc",
+                "eth"
+            ],
+            "factor": "1.000202518389970",
+            "profit_percent": "0.020251838997000"
+        },
+        {
+            "path": [
+                "btc",
+                "ltc",
+                "sol",
+                "btc"
+            ],
+            "factor": "1.0001941238562688",
+            "profit_percent": "0.0194123856268800"
+        },
+        {
+            "path": [
+                "btc",
+                "ltc",
+                "link",
+                "btc"
+            ],
+            "factor": "1.0001898299574",
+            "profit_percent": "0.0189829957400"
+        },
+        {
+            "path": [
+                "ltc",
+                "bch",
+                "eos",
+                "ltc"
+            ],
+            "factor": "1.0001238327044928",
+            "profit_percent": "0.0123832704492800"
         },
         {
             "path": [
                 "bch",
-                "sol",
+                "eos",
+                "link",
+                "bch"
+            ],
+            "factor": "1.0001220590273904",
+            "profit_percent": "0.0122059027390400"
+        },
+        {
+            "path": [
+                "xrp",
+                "bch",
+                "eos",
+                "xrp"
+            ],
+            "factor": "1.0001204615626848",
+            "profit_percent": "0.0120461562684800"
+        },
+        {
+            "path": [
+                "bch",
+                "eos",
                 "dot",
                 "bch"
             ],
-            "factor": "1.00000489226994",
-            "profit_percent": "0.00048922699400"
+            "factor": "1.0001201467599216",
+            "profit_percent": "0.0120146759921600"
+        },
+        {
+            "path": [
+                "bch",
+                "eos",
+                "xlm",
+                "bch"
+            ],
+            "factor": "1.0001198965395132",
+            "profit_percent": "0.0119896539513200"
+        },
+        {
+            "path": [
+                "bch",
+                "eos",
+                "sol",
+                "bch"
+            ],
+            "factor": "1.0001196454506048",
+            "profit_percent": "0.0119645450604800"
+        },
+        {
+            "path": [
+                "btc",
+                "xrp",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.000082830968",
+            "profit_percent": "0.008283096800"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.0000812062352488",
+            "profit_percent": "0.0081206235248800"
+        },
+        {
+            "path": [
+                "btc",
+                "bch",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.00008108172232",
+            "profit_percent": "0.00810817223200"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.0000800192571552",
+            "profit_percent": "0.0080019257155200"
+        },
+        {
+            "path": [
+                "btc",
+                "sol",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.00007808055168",
+            "profit_percent": "0.00780805516800"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "eos",
+                "eth"
+            ],
+            "factor": "1.00007741719080",
+            "profit_percent": "0.00774171908000"
+        },
+        {
+            "path": [
+                "bch",
+                "xlm",
+                "eos",
+                "bch"
+            ],
+            "factor": "1.00002841476125",
+            "profit_percent": "0.00284147612500"
+        },
+        {
+            "path": [
+                "bch",
+                "xlm",
+                "link",
+                "bch"
+            ],
+            "factor": "1.0000205543907666",
+            "profit_percent": "0.0020554390766600"
+        },
+        {
+            "path": [
+                "bch",
+                "xlm",
+                "sol",
+                "bch"
+            ],
+            "factor": "1.0000191625381512",
+            "profit_percent": "0.0019162538151200"
         },
         {
             "path": [
                 "xrp",
-                "dot",
-                "sol",
+                "bch",
+                "xlm",
                 "xrp"
             ],
-            "factor": "1.00000487345757830",
-            "profit_percent": "0.00048734575783000"
+            "factor": "1.0000191579231048",
+            "profit_percent": "0.0019157923104800"
+        },
+        {
+            "path": [
+                "eth",
+                "eos",
+                "bch",
+                "eth"
+            ],
+            "factor": "1.0000189917962343",
+            "profit_percent": "0.0018991796234300"
+        },
+        {
+            "path": [
+                "bch",
+                "xlm",
+                "dot",
+                "bch"
+            ],
+            "factor": "1.0000188398848004",
+            "profit_percent": "0.0018839884800400"
+        },
+        {
+            "path": [
+                "ltc",
+                "bch",
+                "xlm",
+                "ltc"
+            ],
+            "factor": "1.0000187617492968",
+            "profit_percent": "0.0018761749296800"
+        },
+        {
+            "path": [
+                "btc",
+                "link",
+                "dot",
+                "btc"
+            ],
+            "factor": "1.00001844923552",
+            "profit_percent": "0.00184492355200"
+        },
+        {
+            "path": [
+                "eth",
+                "eos",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.0000182829343476",
+            "profit_percent": "0.0018282934347600"
+        },
+        {
+            "path": [
+                "eth",
+                "dot",
+                "btc",
+                "eth"
+            ],
+            "factor": "1.00001709166788",
+            "profit_percent": "0.00170916678800"
+        },
+        {
+            "path": [
+                "btc",
+                "sol",
+                "xrp",
+                "btc"
+            ],
+            "factor": "1.00001540001792",
+            "profit_percent": "0.00154000179200"
+        },
+        {
+            "path": [
+                "btc",
+                "dot",
+                "xrp",
+                "btc"
+            ],
+            "factor": "1.0000141838174592",
+            "profit_percent": "0.0014183817459200"
+        },
+        {
+            "path": [
+                "eth",
+                "eos",
+                "ltc",
+                "eth"
+            ],
+            "factor": "1.000012959645392",
+            "profit_percent": "0.001295964539200"
         },
         {
             "path": [
@@ -517,498 +747,558 @@
                 "xrp",
                 "eth"
             ],
-            "factor": "1.0000041839718120",
-            "profit_percent": "0.0004183971812000"
+            "factor": "1.0000123716812108",
+            "profit_percent": "0.0012371681210800"
+        },
+        {
+            "path": [
+                "btc",
+                "xlm",
+                "xrp",
+                "btc"
+            ],
+            "factor": "1.0000121379890304",
+            "profit_percent": "0.0012137989030400"
+        },
+        {
+            "path": [
+                "eth",
+                "eos",
+                "link",
+                "eth"
+            ],
+            "factor": "1.0000121262089376",
+            "profit_percent": "0.0012126208937600"
+        },
+        {
+            "path": [
+                "btc",
+                "bch",
+                "xrp",
+                "btc"
+            ],
+            "factor": "1.00001177342976",
+            "profit_percent": "0.00117734297600"
+        },
+        {
+            "path": [
+                "btc",
+                "eos",
+                "xrp",
+                "btc"
+            ],
+            "factor": "1.0000109478255104",
+            "profit_percent": "0.0010947825510400"
+        },
+        {
+            "path": [
+                "bch",
+                "link",
+                "eos",
+                "bch"
+            ],
+            "factor": "1.00000966176095904",
+            "profit_percent": "0.00096617609590400"
+        },
+        {
+            "path": [
+                "eth",
+                "eos",
+                "sol",
+                "eth"
+            ],
+            "factor": "1.0000086990288296",
+            "profit_percent": "0.0008699028829600"
         },
         {
             "path": [
                 "ltc",
                 "eos",
-                "sol",
+                "bch",
                 "ltc"
             ],
-            "factor": "1.00000404310470222",
-            "profit_percent": "0.00040431047022200"
+            "factor": "1.0000086719588649",
+            "profit_percent": "0.0008671958864900"
+        },
+        {
+            "path": [
+                "bch",
+                "dot",
+                "eos",
+                "bch"
+            ],
+            "factor": "1.00000742172341584",
+            "profit_percent": "0.00074217234158400"
+        },
+        {
+            "path": [
+                "eth",
+                "link",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.00000715853837502",
+            "profit_percent": "0.00071585383750200"
+        },
+        {
+            "path": [
+                "xrp",
+                "eos",
+                "bch",
+                "xrp"
+            ],
+            "factor": "1.00000711590017196",
+            "profit_percent": "0.00071159001719600"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.00000670697789108",
+            "profit_percent": "0.00067069778910800"
+        },
+        {
+            "path": [
+                "eth",
+                "sol",
+                "xrp",
+                "eth"
+            ],
+            "factor": "1.00000647560429616",
+            "profit_percent": "0.00064756042961600"
+        },
+        {
+            "path": [
+                "eth",
+                "sol",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.00000599607785016",
+            "profit_percent": "0.00059960778501600"
+        },
+        {
+            "path": [
+                "eth",
+                "ltc",
+                "dot",
+                "eth"
+            ],
+            "factor": "1.00000522424563712",
+            "profit_percent": "0.00052242456371200"
         },
         {
             "path": [
                 "ltc",
                 "sol",
+                "xrp",
+                "ltc"
+            ],
+            "factor": "1.0000048893882276372",
+            "profit_percent": "0.0004889388227637200"
+        },
+        {
+            "path": [
+                "xrp",
+                "link",
+                "sol",
+                "xrp"
+            ],
+            "factor": "1.0000048587513983856",
+            "profit_percent": "0.0004858751398385600"
+        },
+        {
+            "path": [
+                "xrp",
+                "dot",
+                "sol",
+                "xrp"
+            ],
+            "factor": "1.000004710202784",
+            "profit_percent": "0.000471020278400"
+        },
+        {
+            "path": [
+                "xrp",
+                "bch",
+                "sol",
+                "xrp"
+            ],
+            "factor": "1.00000381020169344",
+            "profit_percent": "0.00038102016934400"
+        },
+        {
+            "path": [
+                "xrp",
+                "xlm",
+                "sol",
+                "xrp"
+            ],
+            "factor": "1.0000036852653276",
+            "profit_percent": "0.0003685265327600"
+        },
+        {
+            "path": [
+                "ltc",
+                "link",
+                "eos",
+                "ltc"
+            ],
+            "factor": "1.00000366136083152",
+            "profit_percent": "0.00036613608315200"
+        },
+        {
+            "path": [
+                "xrp",
+                "eos",
+                "sol",
+                "xrp"
+            ],
+            "factor": "1.00000283702356752",
+            "profit_percent": "0.00028370235675200"
+        },
+        {
+            "path": [
+                "eos",
+                "xlm",
+                "link",
+                "eos"
+            ],
+            "factor": "1.0000016006855198346",
+            "profit_percent": "0.0001600685519834600"
+        },
+        {
+            "path": [
+                "ltc",
+                "xlm",
+                "eos",
+                "ltc"
+            ],
+            "factor": "1.00000144437186000",
+            "profit_percent": "0.00014443718600000"
+        },
+        {
+            "path": [
+                "xrp",
+                "link",
+                "eos",
+                "xrp"
+            ],
+            "factor": "1.0000014228943721082",
+            "profit_percent": "0.0001422894372108200"
+        },
+        {
+            "path": [
+                "eos",
+                "dot",
+                "link",
+                "eos"
+            ],
+            "factor": "1.0000013999392791864",
+            "profit_percent": "0.0001399939279186400"
+        },
+        {
+            "path": [
+                "eth",
+                "link",
+                "xrp",
+                "eth"
+            ],
+            "factor": "1.00000119665594236",
+            "profit_percent": "0.00011966559423600"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "link",
+                "eth"
+            ],
+            "factor": "1.00000101247659984384",
+            "profit_percent": "0.00010124765998438400"
+        },
+        {
+            "path": [
+                "eth",
+                "ltc",
+                "link",
+                "eth"
+            ],
+            "factor": "1.00000101020303725728",
+            "profit_percent": "0.00010102030372572800"
+        },
+        {
+            "path": [
+                "eth",
+                "sol",
+                "link",
+                "eth"
+            ],
+            "factor": "1.00000091808964524520",
+            "profit_percent": "0.00009180896452452000"
+        },
+        {
+            "path": [
+                "ltc",
+                "eos",
+                "link",
+                "ltc"
+            ],
+            "factor": "1.0000008607112615664",
+            "profit_percent": "0.0000860711261566400"
+        },
+        {
+            "path": [
+                "ltc",
+                "eos",
                 "dot",
                 "ltc"
             ],
-            "factor": "1.00000391791453236",
-            "profit_percent": "0.00039179145323600"
+            "factor": "1.000000756041301896",
+            "profit_percent": "0.000075604130189600"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "xrp",
+                "eth"
+            ],
+            "factor": "1.00000055900830176",
+            "profit_percent": "0.00005590083017600"
+        },
+        {
+            "path": [
+                "ltc",
+                "eos",
+                "xrp",
+                "ltc"
+            ],
+            "factor": "1.0000004966409539442",
+            "profit_percent": "0.0000496640953944200"
+        },
+        {
+            "path": [
+                "eos",
+                "link",
+                "dot",
+                "eos"
+            ],
+            "factor": "1.00000036609370765952",
+            "profit_percent": "0.00003660937076595200"
+        },
+        {
+            "path": [
+                "xrp",
+                "sol",
+                "xlm",
+                "xrp"
+            ],
+            "factor": "1.0000003290832441413",
+            "profit_percent": "0.0000329083244141300"
+        },
+        {
+            "path": [
+                "eos",
+                "link",
+                "xlm",
+                "eos"
+            ],
+            "factor": "1.00000030194792000",
+            "profit_percent": "0.00003019479200000"
+        },
+        {
+            "path": [
+                "ltc",
+                "link",
+                "dot",
+                "ltc"
+            ],
+            "factor": "1.0000003012015497342",
+            "profit_percent": "0.0000301201549734200"
+        },
+        {
+            "path": [
+                "xrp",
+                "eos",
+                "link",
+                "xrp"
+            ],
+            "factor": "1.00000024636237752072",
+            "profit_percent": "0.00002463623775207200"
+        },
+        {
+            "path": [
+                "ltc",
+                "bch",
+                "sol",
+                "ltc"
+            ],
+            "factor": "1.00000023667644233000",
+            "profit_percent": "0.00002366764423300000"
+        },
+        {
+            "path": [
+                "xrp",
+                "sol",
+                "link",
+                "xrp"
+            ],
+            "factor": "1.00000022174768260695",
+            "profit_percent": "0.00002217476826069500"
+        },
+        {
+            "path": [
+                "ltc",
+                "link",
+                "sol",
+                "ltc"
+            ],
+            "factor": "1.00000015295227204500",
+            "profit_percent": "0.00001529522720450000"
         },
         {
             "path": [
                 "sol",
+                "xlm",
                 "dot",
+                "sol"
+            ],
+            "factor": "1.0000001275945690568",
+            "profit_percent": "0.0000127594569056800"
+        },
+        {
+            "path": [
+                "sol",
+                "xlm",
                 "link",
                 "sol"
             ],
-            "factor": "1.00000370793787650",
-            "profit_percent": "0.00037079378765000"
+            "factor": "1.0000001235904184712",
+            "profit_percent": "0.0000123590418471200"
         },
         {
             "path": [
                 "eth",
-                "link",
-                "xrp",
+                "sol",
+                "ltc",
                 "eth"
             ],
-            "factor": "1.00000366611293940",
-            "profit_percent": "0.00036661129394000"
+            "factor": "1.0000001192919676750",
+            "profit_percent": "0.0000119291967675000"
+        },
+        {
+            "path": [
+                "bch",
+                "sol",
+                "link",
+                "bch"
+            ],
+            "factor": "1.00000009544061997620",
+            "profit_percent": "0.00000954406199762000"
         },
         {
             "path": [
                 "xrp",
-                "sol",
-                "dot",
+                "link",
+                "xlm",
                 "xrp"
             ],
-            "factor": "1.0000035956878848",
-            "profit_percent": "0.0003595687884800"
+            "factor": "1.0000000769260191768",
+            "profit_percent": "0.0000076926019176800"
         },
         {
             "path": [
                 "sol",
+                "link",
                 "dot",
-                "xlm",
                 "sol"
             ],
-            "factor": "1.000003458519072",
-            "profit_percent": "0.000345851907200"
+            "factor": "1.00000007422138998980",
+            "profit_percent": "0.00000742213899898000"
         },
         {
             "path": [
-                "eth",
-                "eos",
-                "ltc",
-                "eth"
-            ],
-            "factor": "1.0000030153962408",
-            "profit_percent": "0.0003015396240800"
-        },
-        {
-            "path": [
-                "eth",
-                "eos",
-                "link",
-                "eth"
-            ],
-            "factor": "1.0000029276688770",
-            "profit_percent": "0.0002927668877000"
-        },
-        {
-            "path": [
-                "ltc",
+                "xrp",
                 "xlm",
-                "eos",
-                "ltc"
+                "link",
+                "xrp"
             ],
-            "factor": "1.00000198882924396",
-            "profit_percent": "0.00019888292439600"
+            "factor": "1.0000000731411849026",
+            "profit_percent": "0.0000073141184902600"
         },
         {
             "path": [
-                "eth",
+                "ltc",
                 "link",
                 "bch",
-                "eth"
+                "ltc"
             ],
-            "factor": "1.0000017703796499720",
-            "profit_percent": "0.0001770379649972000"
+            "factor": "1.0000000616904664803",
+            "profit_percent": "0.0000061690466480300"
         },
         {
             "path": [
-                "eth",
                 "link",
-                "sol",
-                "eth"
+                "dot",
+                "xlm",
+                "link"
             ],
-            "factor": "1.0000017170759571450",
-            "profit_percent": "0.0001717075957145000"
+            "factor": "1.0000000523652368002",
+            "profit_percent": "0.0000052365236800200"
+        },
+        {
+            "path": [
+                "link",
+                "xlm",
+                "dot",
+                "link"
+            ],
+            "factor": "1.0000000507035905184",
+            "profit_percent": "0.0000050703590518400"
         },
         {
             "path": [
                 "ltc",
-                "sol",
-                "xlm",
+                "bch",
+                "link",
                 "ltc"
             ],
-            "factor": "1.0000016666381264684",
-            "profit_percent": "0.0001666638126468400"
+            "factor": "1.0000000242993110589312",
+            "profit_percent": "0.0000024299311058931200"
+        },
+        {
+            "path": [
+                "eth",
+                "bch",
+                "sol",
+                "eth"
+            ],
+            "factor": "1.00000002426799761312",
+            "profit_percent": "0.00000242679976131200"
         },
         {
             "path": [
                 "eos",
-                "sol",
-                "link",
+                "xlm",
+                "dot",
                 "eos"
             ],
-            "factor": "1.00000165546276443",
-            "profit_percent": "0.00016554627644300"
-        },
-        {
-            "path": [
-                "eth",
-                "link",
-                "ltc",
-                "eth"
-            ],
-            "factor": "1.0000016268168935184",
-            "profit_percent": "0.0001626816893518400"
-        },
-        {
-            "path": [
-                "ltc",
-                "xlm",
-                "dot",
-                "ltc"
-            ],
-            "factor": "1.0000012433834111808",
-            "profit_percent": "0.0001243383411180800"
-        },
-        {
-            "path": [
-                "bch",
-                "link",
-                "dot",
-                "bch"
-            ],
-            "factor": "1.00000124082271589844",
-            "profit_percent": "0.00012408227158984400"
-        },
-        {
-            "path": [
-                "ltc",
-                "xlm",
-                "xrp",
-                "ltc"
-            ],
-            "factor": "1.0000012155360455256",
-            "profit_percent": "0.0001215536045525600"
-        },
-        {
-            "path": [
-                "ltc",
-                "dot",
-                "bch",
-                "ltc"
-            ],
-            "factor": "1.00000107097234600",
-            "profit_percent": "0.00010709723460000"
-        },
-        {
-            "path": [
-                "ltc",
-                "eos",
-                "xlm",
-                "ltc"
-            ],
-            "factor": "1.0000010077646519028",
-            "profit_percent": "0.0001007764651902800"
-        },
-        {
-            "path": [
-                "eth",
-                "ltc",
-                "link",
-                "eth"
-            ],
-            "factor": "1.000000936179352800",
-            "profit_percent": "0.000093617935280000"
-        },
-        {
-            "path": [
-                "ltc",
-                "dot",
-                "xlm",
-                "ltc"
-            ],
-            "factor": "1.00000091690346624",
-            "profit_percent": "0.00009169034662400"
-        },
-        {
-            "path": [
-                "eth",
-                "bch",
-                "link",
-                "eth"
-            ],
-            "factor": "1.00000086236128062765",
-            "profit_percent": "0.00008623612806276500"
-        },
-        {
-            "path": [
-                "eth",
-                "sol",
-                "link",
-                "eth"
-            ],
-            "factor": "1.00000085602158815205",
-            "profit_percent": "0.00008560215881520500"
-        },
-        {
-            "path": [
-                "ltc",
-                "xlm",
-                "link",
-                "ltc"
-            ],
-            "factor": "1.0000007778514095552",
-            "profit_percent": "0.0000777851409555200"
-        },
-        {
-            "path": [
-                "ltc",
-                "xlm",
-                "sol",
-                "ltc"
-            ],
-            "factor": "1.00000069977681146",
-            "profit_percent": "0.00006997768114600"
-        },
-        {
-            "path": [
-                "ltc",
-                "xlm",
-                "bch",
-                "ltc"
-            ],
-            "factor": "1.00000068946439200",
-            "profit_percent": "0.00006894643920000"
-        },
-        {
-            "path": [
-                "ltc",
-                "dot",
-                "eos",
-                "ltc"
-            ],
-            "factor": "1.00000068264116104",
-            "profit_percent": "0.00006826411610400"
-        },
-        {
-            "path": [
-                "eth",
-                "ltc",
-                "xrp",
-                "eth"
-            ],
-            "factor": "1.00000057986650880",
-            "profit_percent": "0.00005798665088000"
+            "factor": "1.0000000203820380740448",
+            "profit_percent": "0.0000020382038074044800"
         },
         {
             "path": [
                 "xrp",
-                "sol",
-                "xlm",
-                "xrp"
-            ],
-            "factor": "1.0000005326475087336",
-            "profit_percent": "0.0000532647508733600"
-        },
-        {
-            "path": [
-                "sol",
-                "xlm",
                 "link",
-                "sol"
-            ],
-            "factor": "1.0000004106988202720",
-            "profit_percent": "0.0000410698820272000"
-        },
-        {
-            "path": [
-                "bch",
-                "sol",
-                "xlm",
-                "bch"
-            ],
-            "factor": "1.0000002967024224",
-            "profit_percent": "0.0000296702422400"
-        },
-        {
-            "path": [
-                "ltc",
-                "link",
-                "xrp",
-                "ltc"
-            ],
-            "factor": "1.000000296481313820",
-            "profit_percent": "0.000029648131382000"
-        },
-        {
-            "path": [
-                "ltc",
-                "link",
-                "dot",
-                "ltc"
-            ],
-            "factor": "1.000000284854437020",
-            "profit_percent": "0.000028485443702000"
-        },
-        {
-            "path": [
-                "eth",
-                "bch",
-                "xrp",
-                "eth"
-            ],
-            "factor": "1.0000002454844670",
-            "profit_percent": "0.0000245484467000"
-        },
-        {
-            "path": [
-                "xrp",
-                "xlm",
-                "eos",
-                "xrp"
-            ],
-            "factor": "1.00000023222995042472",
-            "profit_percent": "0.00002322299504247200"
-        },
-        {
-            "path": [
-                "ltc",
-                "eos",
-                "xrp",
-                "ltc"
-            ],
-            "factor": "1.0000001819716916112",
-            "profit_percent": "0.0000181971691611200"
-        },
-        {
-            "path": [
-                "ltc",
-                "eos",
-                "dot",
-                "ltc"
-            ],
-            "factor": "1.0000001778206098032",
-            "profit_percent": "0.0000177820609803200"
-        },
-        {
-            "path": [
-                "sol",
-                "xlm",
-                "dot",
-                "sol"
-            ],
-            "factor": "1.0000001306895180672",
-            "profit_percent": "0.0000130689518067200"
-        },
-        {
-            "path": [
-                "eos",
-                "dot",
-                "xlm",
-                "eos"
-            ],
-            "factor": "1.00000011071337898752",
-            "profit_percent": "0.00001107133789875200"
-        },
-        {
-            "path": [
-                "ltc",
-                "link",
-                "bch",
-                "ltc"
-            ],
-            "factor": "1.000000087983579375",
-            "profit_percent": "0.000008798357937500"
-        },
-        {
-            "path": [
-                "ltc",
-                "dot",
-                "xrp",
-                "ltc"
-            ],
-            "factor": "1.000000064521385984",
-            "profit_percent": "0.000006452138598400"
-        },
-        {
-            "path": [
-                "eth",
-                "ltc",
-                "sol",
-                "eth"
-            ],
-            "factor": "1.0000000533578523929280",
-            "profit_percent": "0.0000053357852392928000"
-        },
-        {
-            "path": [
-                "xrp",
-                "xlm",
                 "dot",
                 "xrp"
             ],
-            "factor": "1.000000047474700406784",
-            "profit_percent": "0.000004747470040678400"
-        },
-        {
-            "path": [
-                "bch",
-                "sol",
-                "link",
-                "bch"
-            ],
-            "factor": "1.0000000415982219885",
-            "profit_percent": "0.0000041598221988500"
-        },
-        {
-            "path": [
-                "xrp",
-                "eos",
-                "xlm",
-                "xrp"
-            ],
-            "factor": "1.0000000370049236461500",
-            "profit_percent": "0.0000037004923646150000"
-        },
-        {
-            "path": [
-                "eth",
-                "sol",
-                "bch",
-                "eth"
-            ],
-            "factor": "1.0000000368439785960436",
-            "profit_percent": "0.0000036843978596043600"
-        },
-        {
-            "path": [
-                "bch",
-                "link",
-                "sol",
-                "bch"
-            ],
-            "factor": "1.0000000335548756687835",
-            "profit_percent": "0.0000033554875668783500"
-        },
-        {
-            "path": [
-                "eth",
-                "ltc",
-                "bch",
-                "eth"
-            ],
-            "factor": "1.000000031171615263488",
-            "profit_percent": "0.000003117161526348800"
-        },
-        {
-            "path": [
-                "xrp",
-                "eos",
-                "dot",
-                "xrp"
-            ],
-            "factor": "1.000000018825306752000",
-            "profit_percent": "0.000001882530675200000"
+            "factor": "1.0000000052074481811237",
+            "profit_percent": "5.207448181123700E-7"
         }
     ],
     "executable_opportunities": [],
@@ -1019,7 +1309,7 @@
         "cycle": null,
         "orders": []
     },
-    "currency_data_file": "/Users/est_kell/Projects/data5510_mycode/Homework/FinalProject/data/currency_pair_2026.12.15:15.12.txt",
+    "currency_data_file": "/Users/est_kell/Projects/data5510_mycode/Homework/FinalProject/data/currency_pair_2026.12.15:15.26.txt",
     "paper_order_test": {
         "test_type": "API connectivity test",
         "platform": "Alpaca",
